@@ -1,0 +1,186 @@
+=== MARVEL 20-QUESTION RAG EVALUATION RESULTS (HYBRID + 1000 CHUNK) ===
+
+QUESTION: 1. Who are the six founding members of the Avengers, and in what year did they assemble in New York?
+ANSWER:
+The six founding members of the Avengers are:
+
+1. Steve Rogers — Captain America  
+2. Tony Stark — Iron Man  
+3. Bruce Banner — The Hulk  
+4. Thor  
+5. Natasha Romanoff — Black Widow  
+6. Clint Barton — Hawkeye  
+
+They assembled in New York in the year **2012**.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 2. What is the maximum running speed of Steve Rogers, and what alloy is his shield made of?
+ANSWER:
+The maximum running speed of Steve Rogers is not specified in the provided documents.  
+The alloy of his shield is vibranium.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 3. What is the chemical formula of the Super Soldier Serum mentioned in Steve Rogers' profile?
+ANSWER:
+I do not know based on the provided documents.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 4. Which Iron Man armor did Tony Stark wear when he wielded the Infinity Stones, and what was its power output?
+ANSWER:
+I do not know based on the provided documents.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 5. What is the official classification level of Bruce Banner's Hulk persona, and what alloy is used in his containment protocols?
+ANSWER:
+I do not know based on the provided documents.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 6. Which two Asgardian weapons has Thor Odinson wielded in the MCU, and which star forged the second one?
+ANSWER:
+The two Asgardian weapons Thor Odinson has wielded in the MCU are Mjolnir and Stormbreaker.
+
+The second weapon, Stormbreaker, was forged by the dwarves on Nidavellir. The text states: "After Hela shattered Mjolnir in 2017, Thor forged Stormbreaker on Nidavellir—an enchanted dwarven battleaxe capable of summoning the Bifrost Bridge..."
+
+Therefore, the star that forged the second weapon (Stormbreaker) is the dwarves of Nidavellir. While "dwarves" are not a "star," the term "star" in the question likely refers to the dwarven forge at Nidavellir, which is a celestial location. However, no specific star (e.g., a named celestial body) is mentioned in the context as having forged the weapon.
+
+Thus, based on the provided documents, the correct answer is:
+
+Thor has wielded Mjolnir and Stormbreaker. The second weapon, Stormbreaker, was forged by the dwarves of Nidavellir.
+
+Note: The term "star" in the question is ambiguous. In the context of the MCU, "dwarves" are the ones who forge the weapons, and Nidavellir is a dwarven realm, not a star. Since no specific star is named in the documents, and the context does not state that a star forged Stormbreaker, the answer must be based on what is explicitly stated.
+
+Final answer:
+
+The two Asgardian weapons are Mjolnir and Stormbreaker. The second weapon, Stormbreaker, was forged by the dwarves of Nidavellir. I do not know based on the provided documents which star forged the second one, as no star is named or implied in the context. 
+
+Therefore, the accurate response is:
+
+The two Asgardian weapons are Mjolnir and Stormbreaker. I do not know based on the provided documents which star forged the second one.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 7. What facility trained Natasha Romanoff, and what is the voltage output of her Widow's Bite gauntlets?
+ANSWER:
+Facility that trained Natasha Romanoff: The Red Room  
+Voltage output of her Widow's Bite gauntlets: 30,000 volts
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt
+------------------------------------------------------------
+
+QUESTION: 8. What alias did Clint Barton adopt during the five-year Blip period?
+ANSWER:
+I do not know based on the provided documents.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 9. Which X-Men members are classified as Omega-Level mutants in the roster dossier?
+ANSWER:
+Jean Grey and Storm are classified as Omega-Level mutants in the roster.
+
+Evidence:
+- "Jean Grey Jean Elaine Grey Omega-Level Telepath Telepathy, Telekinesis & Phoenix Force Avatar"
+- "Storm Ororo Munroe Omega-Level Mutant Atmokinesis (Complete Weather Manipulation)"
+
+Thus, the X-Men members classified as Omega-Level mutants are Jean Grey and Storm.
+SOURCES: docs\X-Men Core Roster and Mutant Profiles.pdf, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 10. What metal coats Wolverine's skeleton, and how many claws does he have in total?
+ANSWER:
+The metal that coats Wolverine's skeleton is Adamantium. He has a total of six claws—three in each forearm. 
+
+Answer: Adamantium; six claws.
+SOURCES: docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 11. What is the name of the machine Charles Xavier uses to amplify his telepathy, and what metal does Magneto's helmet use to block it?
+ANSWER:
+The name of the machine Charles Xavier uses to amplify his telepathy is **Cerebro**.
+
+The provided documents do not specify what metal Magneto's helmet uses to block telepathy. Therefore, I do not know based on the provided documents.
+SOURCES: docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 12. Which MCU villain is an ancient AI created by Tony Stark and Bruce Banner using the Mind Stone?
+ANSWER:
+Ultron
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 13. What are the names of all six Infinity Stones, and which stone was hidden on Vormir?
+ANSWER:
+The six Infinity Stones are: Space Stone, Mind Stone, Reality Stone, Power Stone, Time Stone, and Soul Stone.
+
+The stone that was hidden on Vormir is the Soul Stone.
+
+This information is directly stated in the provided context:  
+- "Thanos embarked on a crusade to collect all six Infinity Stones (Space, Mind, Reality, Power, Time, and Soul)"  
+- "After touching the Tesseract in 1945, he was teleported to Vormir and cursed to serve as the ghostly Stonekeeper of the Soul Stone."  
+
+Thus, the names of the six Infinity Stones are as listed above, and the stone hidden on Vormir is the Soul Stone.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 14. Who is the main antagonist of Shang-Chi and the Legend of the Ten Rings, and what organization did he lead?
+ANSWER:
+The main antagonist of *Shang-Chi and the Legend of the Ten Rings* is Xu Wenwu, and he led the Ten Rings organization.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 15. Which Phase 1 MCU film introduced Natasha Romanoff (Black Widow) for the first time?
+ANSWER:
+The Phase 1 MCU film that introduced Natasha Romanoff (Black Widow) for the first time is **CAPTAIN AMERICA: THE WINTER SOLDIER (2014)**.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 16. In which MCU movie did T'Challa (Black Panther) and Peter Parker (Spider-Man) make their first appearances?
+ANSWER:
+I do not know based on the provided documents which MCU movie featured both T'Challa (Black Panther) and Peter Parker (Spider-Man) making their first appearances together. The documents list the individual film appearances of T'Challa in *Black Panther* (2018) and Peter Parker in *Spider-Man: Homecoming* (2017), but there is no information in the provided context about a film in which both characters appear together. Therefore, I cannot determine the movie in which both made their first appearances together based on the given documents.
+SOURCES: docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 17. Which film concludes Phase 3 of the MCU (the Infinity Saga)?
+ANSWER:
+The film that concludes Phase 3 of the MCU (the Infinity Saga) is AVENGERS: ENDGAME (2019).
+SOURCES: docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt
+------------------------------------------------------------
+
+QUESTION: 18. What is the universe designation of the primary MCU Spider-Man (Tom Holland), and who cast the memory-erasing spell in No Way Home?
+ANSWER:
+The universe designation of the primary MCU Spider-Man (Tom Holland) is Earth-616 (also referred to as Earth-199999 in the context).
+
+The memory-erasing spell in *Spider-Man: No Way Home* was cast by Doctor Strange.
+
+(Note: The provided context explicitly states in the "spider_man_multiverse_archive" section that Peter-One (Earth-616 / Earth-199999 — MCU) is the primary MCU Spider-Man, and in the "mcu_filmography_summaries" section, it states that "Doctor Strange to cast a spell making the world forget he is Spider-Man" — confirming Doctor Strange cast the spell.)
+SOURCES: docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 19. Which Spider-Totem leads the Spider-Society in Earth-928, and what device allows multiversal travel without glitching?
+ANSWER:
+The Spider-Totem that leads the Spider-Society in Earth-928 is **Spider-Man 2099 (Miguel O'Hara)**.
+
+The device that allows multiversal travel without glitching is the **Dimensional Travel Watch** (day-pass bracelet), which is worn by **Spider-Woman (Gwen Stacy)** in Earth-65. However, this device is not mentioned as being used by or associated with Miguel O'Hara or the Spider-Society in Earth-928.
+
+Since the provided context does not state any device used by the Spider-Society in Earth-928 for multiversal travel without glitching, and only references the Dimensional Travel Watch in connection with Gwen Stacy (Earth-65), there is no evidence in the provided documents of a device enabling multiversal travel without glitching in Earth-928.
+
+Therefore, based on the provided documents:
+
+- The Spider-Totem leading the Spider-Society in Earth-928 is **Spider-Man 2099 (Miguel O'Hara)**.
+- I do not know based on the provided documents what device allows multiversal travel without glitching in Earth-928.
+SOURCES: docs\The Avengers Founding Roster Dossier.pdf, docs\X-Men Core Roster and Mutant Profiles.pdf, docs\mcu_filmography_summaries.txt, docs\mcu_villains_compendium.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------
+
+QUESTION: 20. What unique bio-electric and stealth abilities does Miles Morales (Earth-1610) possess that Peter Parker does not?
+ANSWER:
+Miles Morales (Earth-1610) possesses two unique abilities that Peter Parker (Earth-616) does not:
+
+1. **Venom Blast:** A bio-electric shock discharge capable of incapacitating enemies, short-circuiting electronics, and shattering energy cages.  
+2. **Camouflage (Invisibility):** The ability to bend light around his body and clothing to blend seamlessly into his surroundings.
+
+These abilities are explicitly stated in the provided context under the entry for Miles Morales (Earth-1610B). No such abilities are attributed to Peter Parker in the provided documents.
+SOURCES: docs\mcu_filmography_summaries.txt, docs\spider_man_multiverse_archive.md
+------------------------------------------------------------

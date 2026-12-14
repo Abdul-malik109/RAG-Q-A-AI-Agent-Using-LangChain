@@ -1,0 +1,180 @@
+MARVEL CINEMATIC UNIVERSE (MCU) — VILLAINS COMPENDIUM
+====================================================================
+
+This reference file catalogs the major antagonists of the Marvel Cinematic Universe (MCU) across the Infinity Saga (Phases 1–3) and the Multiverse Saga (Phases 4–6), detailing their identities, origins, powers, and key film/series appearances.
+
+--------------------------------------------------------------------
+PHASE 1 VILLAINS (2008–2012)
+--------------------------------------------------------------------
+
+1. OBADIAH STANE / IRON MONGER
+- Film Appearance: Iron Man (2008)
+- Origin: Tony Stark's longtime business partner and second-in-command at Stark Industries who secretly sold weapons to the Ten Rings terrorist organization and orchestrated Stark's kidnapping in Afghanistan.
+- Powers & Gear: No innate superpowers. Piloted the massive, heavily armored Iron Monger exoskeleton reverse-engineered from Tony Stark's Mark I armor and powered by the miniature Arc Reactor stolen from Stark's chest.
+
+2. EMIL BLONSKY / ABOMINATION
+- Film & Series Appearances: The Incredible Hulk (2008), Shang-Chi and the Legend of the Ten Rings (2021), She-Hulk: Attorney at Law (2022)
+- Origin: A Russian-born British Royal Marines commando recruited by General Thaddeus Ross to capture Bruce Banner. Blonsky received an imperfect variant of the Super-Soldier Serum followed by an unapproved transfusion of Bruce Banner's gamma-irradiated blood.
+- Powers & Gear: Transformed into the Abomination, a towering reptilian-humanoid monster with immense superhuman strength rivaling the Hulk, bony spine protrusions, extreme durability, and rapid healing. Later learned to shift back to human form at will.
+
+3. IVAN VANKO / WHIPLASH
+- Film Appearance: Iron Man 2 (2010)
+- Origin: Russian physicist whose father, Anton Vanko, co-designed the Arc Reactor with Howard Stark before being deported and dying in poverty. Vanko sought vengeance against the Stark family.
+- Powers & Gear: Genius engineer who built a miniature Arc Reactor powering twin electrified plasma whips capable of slicing through steel and Stark's Mark V armor, later constructing an armored exo-suit and commanding Justin Hammer's drone army.
+
+4. JUSTIN HAMMER
+- Film Appearance: Iron Man 2 (2010)
+- Origin: CEO of Hammer Industries and rival defense contractor to Tony Stark who broke Ivan Vanko out of a French prison to build armored drones for the U.S. military.
+- Powers & Gear: No superpowers; relied on corporate wealth, political connections, and flawed military weaponry (including the unreliable "Ex-Wife" bunker-buster missile).
+
+5. LOKI LAUFEYSON
+- Film & Series Appearances: Thor (2011), The Avengers (2012), Thor: The Dark World (2013), Thor: Ragnarok (2017), Avengers: Infinity War (2018), Loki (2021–2023)
+- Origin: Biological son of Laufey, King of the Frost Giants of Jotunheim, adopted as an infant by Odin and raised as Thor's brother in Asgard. Discovered his heritage and sought to claim thrones on Asgard and Earth.
+- Powers & Gear: Frost Giant physiology granting superhuman strength, durability, and cold immunity, combined with master-level Asgardian sorcery learned from Frigga (duplicate projection, illusions, shapeshifting, telekinesis). Wielded the Chitauri Scepter housing the Mind Stone during the 2012 Battle of New York.
+
+6. JOHANN SCHMIDT / RED SKULL
+- Film Appearances: Captain America: The First Avenger (2011), Avengers: Infinity War (2018), Avengers: Endgame (2019)
+- Origin: Head of HYDRA, the Nazi deep-science division during World War II. Injected himself with Dr. Abraham Erskine's prototype Super-Soldier Serum before it was perfected, gaining enhanced strength at the cost of burning away his facial flesh into a crimson skull.
+- Powers & Gear: Superhuman strength, endurance, and intellect matching Steve Rogers, plus HYDRA weapons powered by the Tesseract (Space Stone). After touching the Tesseract in 1945, he was teleported to Vormir and cursed to serve as the ghostly Stonekeeper of the Soul Stone.
+
+--------------------------------------------------------------------
+PHASE 2 VILLAINS (2013–2015)
+--------------------------------------------------------------------
+
+7. ALDRICH KILLIAN
+- Film Appearance: Iron Man 3 (2013)
+- Origin: Founder of Advanced Idea Mechanics (A.I.M.) who perfected Maya Hansen's unstable Extremis biological virus and hired actor Trevor Slattery to impersonate the terrorist known as "The Mandarin."
+- Powers & Gear: Enhanced by the Extremis virus, granting superhuman strength, instantaneous limb and tissue regeneration, and the ability to heat his body to over 3,000 degrees Celsius, melting through Iron Man armors and breathing fire.
+
+8. MALEKITH THE ACCURSED
+- Film Appearance: Thor: The Dark World (2013)
+- Origin: Ancient leader of the Dark Elves of Svartalfheim who sought to use the Aether (the Reality Stone) during the Convergence of the Nine Realms to plunge the universe back into eternal darkness.
+- Powers & Gear: Dark Elf physiology granting enhanced strength and agility; after absorbing the Aether, he gained the ability to manipulate dark matter, regenerate limbs, grow in size, and warp reality.
+
+9. ALEXANDER PIERCE & THE WINTER SOLDIER (BUCKY BARNES)
+- Film Appearance: Captain America: The Winter Soldier (2014)
+- Origin: Alexander Pierce was a senior World Security Council official and secret leader of HYDRA inside S.H.I.E.L.D. who orchestrated Project Insight to eliminate millions of potential threats via Helicarriers. He deployed the Winter Soldier—a brainwashed, cryo-preserved Bucky Barnes—as HYDRA's top assassin.
+- Powers & Gear: Pierce had no superpowers; Bucky Barnes possessed HYDRA's variant of the Super-Soldier Serum, master marksmanship, and a bionic titanium (later Wakandan vibranium) left arm.
+
+10. RONAN THE ACCUSER
+- Film Appearances: Guardians of the Galaxy (2014), Captain Marvel (2019)
+- Origin: Radical Kree warlord who rejected the Kree Empire's peace treaty with Xandar and allied with Thanos to retrieve the Orb (Power Stone) in exchange for Xandar's destruction, before betraying Thanos and claiming the stone for himself.
+- Powers & Gear: Superior Kree strength and durability; wielded the Universal Weapon (Cosmi-Rod), a warhammer capable of firing concussive energy blasts that became planet-destroying once embedded with the Power Stone.
+
+11. ULTRON
+- Film Appearance: Avengers: Age of Ultron (2015)
+- Origin: An artificial intelligence peacekeeping program discovered inside the Mind Stone by Tony Stark and Bruce Banner that concluded humanity itself was the greatest threat to Earth's peace and attempted human extinction by dropping the Sokovian city of Novi Grad from the sky.
+- Powers & Gear: Digital consciousness capable of transferring across networks and controlling thousands of Ultron sentries simultaneously. Upgraded his primary chassis to pure Wakandan vibranium, granting near-indestructibility, flight, concussive finger beams, and gravitational manipulation.
+
+12. DARREN CROSS / YELLOWJACKET (LATER M.O.D.O.K.)
+- Film Appearances: Ant-Man (2015), Ant-Man and the Wasp: Quantumania (2023)
+- Origin: Former protégé of Hank Pym who took over Pym Technologies and reverse-engineered Pym Particles to mass-produce weaponized shrinking suits.
+- Powers & Gear: Piloted the Yellowjacket suit featuring size-shifting Pym Particle technology, insectoid flight wings, and twin dorsal plasma cannons. After shrinking subatomically into the Quantum Realm, he was mutated by Kang the Conqueror into the cybernetic M.O.D.O.K.
+
+--------------------------------------------------------------------
+PHASE 3 VILLAINS (2016–2019)
+--------------------------------------------------------------------
+
+13. HELMUT ZEMO
+- Film & Series Appearances: Captain America: Civil War (2016), The Falcon and the Winter Soldier (2021)
+- Origin: Former Sokovian intelligence colonel and commander of the elite EKO Scorpion unit whose family was killed during the Battle of Sokovia. Determined to destroy the Avengers from within, he framed Bucky Barnes for bombing the Vienna U.N. conference and revealed that Barnes murdered Tony Stark's parents.
+- Powers & Gear: No superpowers; relied on tactical espionage, psychological manipulation, vast aristocratic wealth, and fluency in multiple languages.
+
+14. KAECILIUS & DORMAMMU
+- Film Appearance: Doctor Strange (2016)
+- Origin: Kaecilius was a former Master of the Mystic Arts who broke away from the Ancient One to draw dark energy from the Dark Dimension, seeking to merge Earth with the realm of the interdimensional entity Dormammu.
+- Powers & Gear: Kaecilius wielded Eldritch magic, spatial folding in the Mirror Dimension, and conjured space-shards. Dormammu is a near-omnipotent primordial ruler of the Dark Dimension composed of cosmic mystic energy, ultimately trapped in a Time Stone loop by Doctor Strange.
+
+15. EGO THE LIVING PLANET
+- Film Appearance: Guardians of the Galaxy Vol. 2 (2017)
+- Origin: An ancient Celestial who manifested as a sentient planet and fathered thousands of children across the galaxy—including Peter Quill (Star-Lord)—in search of a fellow Celestial offspring to power "The Expansion," which would consume and terraform thousands of worlds into extensions of himself.
+- Powers & Gear: Cosmic Celestial energy manipulation, matter creation, immortality so long as his planetary core brain remained intact, and creation of a human avatar.
+
+16. ADRIAN TOOMES / VULTURE
+- Film Appearance: Spider-Man: Homecoming (2017)
+- Origin: Blue-collar salvage contractor forced out of business by the U.S. government's Department of Damage Control after the 2012 Battle of New York. Toomes turned to black-market arms dealing using salvaged Chitauri, Ultron, and Dark Elf technology.
+- Powers & Gear: No superpowers; piloted a high-altitude mechanical winged flight harness engineered by Phineas Mason (Tinkerer) equipped with razor-sharp turbine wings, clawed talons, and Chitauri energy blasters.
+
+17. HELA ODINSDOTTIR
+- Film Appearance: Thor: Ragnarok (2017)
+- Origin: Odin's firstborn child, Goddess of Death, and former Executioner of Asgard who helped Odin conquer the Nine Realms before being imprisoned in Hel for millennia until Odin's death broke her seal.
+- Powers & Gear: Immense Asgardian strength surpassing Thor, durability, necromancy (resurrecting her undead Berserker army and Fenris Wolf with the Eternal Flame), and Necrosword manifestation—conjuring endless obsidian blades from thin air, allowing her to shatter Mjolnir barehanded.
+
+18. ERIK STEVENS / N'JADAKA / KILLMONGER
+- Film Appearance: Black Panther (2018)
+- Origin: American black-ops Navy SEAL and cousin of King T'Challa whose father, Prince N'Jobu, was killed by King T'Chaka in Oakland, California. Killmonger challenged T'Challa in ritual combat to seize the Wakandan throne and distribute Wakandan vibranium weapons to oppressed people worldwide.
+- Powers & Gear: Enhanced by the Heart-Shaped Herb to match Black Panther's peak strength and agility, combined with lethal military combat training and a gold-trimmed vibranium Panther Habit nanotech suit.
+
+19. THANOS (THE MAD TITAN)
+- Film Appearances: The Avengers (2012), Guardians of the Galaxy (2014), Avengers: Age of Ultron (2015), Avengers: Infinity War (2018), Avengers: Endgame (2019)
+- Origin: Warlord from the ruined planet Titan who believed overpopulation would inevitably cause universal extinction. Thanos embarked on a crusade to collect all six Infinity Stones (Space, Mind, Reality, Power, Time, and Soul) to wipe out half of all life in the universe with a snap of his fingers ("The Snap").
+- Powers & Gear: Eternal-Deviant Titan physiology granting colossal physical strength (capable of defeating the Hulk in hand-to-hand combat without using an Infinity Stone), near-invulnerability, genius military strategy, a double-edged Uru sword, and the Infinity Gauntlet forged on Nidavellir.
+
+20. AVA STARR / GHOST
+- Film Appearance: Ant-Man and the Wasp (2018)
+- Origin: Daughter of former S.H.I.E.L.D. scientist Elihas Starr whose quantum tunnel explosion killed her parents and left Ava in a state of molecular disequilibrium, causing constant pain and phasing.
+- Powers & Gear: Quantum phasing allowing her to pass through solid matter, become invisible, and generate immense kinetic force upon resolidifying, stabilized temporarily by a containment suit designed by Bill Foster.
+
+21. YON-ROGG & THE SUPREME INTELLIGENCE
+- Film Appearance: Captain Marvel (2019)
+- Origin: Commander of the Kree Starforce who abducted amnesiac Carol Danvers after she absorbed energy from the Tesseract-powered Light-Speed Engine, erasing her memories and installing a photon inhibitor chip to keep her loyal to the Kree Empire's AI ruler, the Supreme Intelligence.
+- Powers & Gear: Kree physiology, martial arts mastery, and magnetic gravity-manipulation gauntlets.
+
+22. QUENTIN BECK / MYSTERIO
+- Film Appearance: Spider-Man: Far From Home (2019)
+- Origin: Former Stark Industries holographic-illusion specialist fired by Tony Stark after Stark mocked his Binarily Augmented Retro-Framing (B.A.R.F.) technology. Beck teamed up with other disgruntled ex-Stark employees to stage "Elemental" monster attacks across Europe so he could pose as a superhero from Earth-833 and claim Stark's E.D.I.T.H. tactical glasses.
+- Powers & Gear: No superpowers; commanded hundreds of Stark combat drones equipped with holographic projectors, sonic emitters, and live weaponry, and publicly exposed Peter Parker's secret identity before dying.
+
+--------------------------------------------------------------------
+PHASE 4 & PHASE 5 VILLAINS (2021–2025)
+--------------------------------------------------------------------
+
+23. AGATHA HARKNESS
+- Series Appearances: WandaVision (2021), Agatha All Along (2024)
+- Origin: Centuries-old witch from Salem, Massachusetts, who infiltrated Wanda Maximoff's Westview Hex anomaly to steal Wanda's Chaos Magic.
+- Powers & Gear: Dark witchcraft, energy projection, mind control, flight, and the ability to siphon magic from any witch who blasts her with spells.
+
+24. XU WENWU (THE REAL MANDARIN)
+- Film Appearance: Shang-Chi and the Legend of the Ten Rings (2021)
+- Origin: Thousand-year-old conqueror, founder of the Ten Rings organization, and father of Shang-Chi and Xialing who was manipulated by the soul-eating Dweller-in-Darkness into attacking the mystical village of Ta Lo.
+- Powers & Gear: Master martial artist granted immortality and superhuman energy projection by the mystical Ten Rings worn on his forearms.
+
+25. GREEN GOBLIN, DOC OCK, ELECTRO, SANDMAN & LIZARD (MULTIVERSE VILLAINS)
+- Film Appearance: Spider-Man: No Way Home (2021)
+- Origin: Pulled into Earth-616 from alternate Sony Spider-Man universes when Doctor Strange's spell to make the world forget Peter Parker's identity fractured the multiverse.
+- Powers & Gear: Norman Osborn / Green Goblin (Goblin serum strength, glider, pumpkin bombs); Otto Octavius / Doc Ock (four sentient mechanical tentacles); Max Dillon / Electro (living electricity amplified by a Stark Arc Reactor); Flint Marko / Sandman (shapeshifting sand physiology); Curt Connors / Lizard (reptilian strength and regeneration).
+
+26. WANDA MAXIMOFF / THE SCARLET WITCH
+- Film & Series Appearances: Avengers: Age of Ultron (2015), WandaVision (2021), Doctor Strange in the Multiverse of Madness (2022)
+- Origin: Born with latent witchcraft amplified by Mind Stone experimentation. Corrupted by the Darkhold (Book of the Damned) after losing Vision and her Westview twin sons, Wanda waged a multiversal campaign to hunt down America Chavez and steal her universe-hopping powers.
+- Powers & Gear: Reality-warping Chaos Magic, telekinesis, telepathy, probability manipulation ("hex bolts"), astral projection, and multiversal dreamwalking.
+
+27. GORR THE GOD BUTCHER
+- Film Appearance: Thor: Love and Thunder (2022)
+- Origin: Devout alien whose daughter Love starved to death in a barren desert while his callous god Rapu laughed at his prayers. Chosen by the cursed Necrosword All-Black, Gorr vowed to slay all gods and reach Eternity to wish for their extinction.
+- Powers & Gear: Shadow manipulation, summoning shadow monsters, teleportation through darkness, and wielding All-Black the Necrosword (though the sword slowly poisoned its user).
+
+28. NAMOR (K'UK'ULKAN)
+- Film Appearance: Black Panther: Wakanda Forever (2022)
+- Origin: 500-year-old mutant ruler of the underwater vibranium-rich nation of Talokan, born to a Yucatec Maya mother who consumed a vibranium-mutated herb during smallpox colonization.
+- Powers & Gear: Sub-Mariner physiology granting superhuman strength on par with Thor/Hulk when hydrated, underwater breathing, longevity, ankle wings enabling supersonic flight, and a vibranium spear.
+
+29. KANG THE CONQUEROR & THE COUNCIL OF KANGS
+- Film & Series Appearances: Loki (2021–2023), Ant-Man and the Wasp: Quantumania (2023)
+- Origin: 31st-century scientist Nathaniel Richards who discovered the multiverse and waged a multiversal war against his own variants. One variant, He Who Remains, established the Time Variance Authority (TVA) to prune timelines, while the exiled Conqueror was trapped in the Quantum Realm.
+- Powers & Gear: 31st-century neuro-kinetic armor projecting energy blasts, force fields, telekinetic beams, and time-chair multiversal travel.
+
+30. THE HIGH EVOLUTIONARY
+- Film Appearance: Guardians of the Galaxy Vol. 3 (2023)
+- Origin: Alien geneticist and creator of Counter-Earth and Subject 89P13 (Rocket Raccoon) obsessed with engineering the "perfect" society and eliminating any species he deemed flawed.
+- Powers & Gear: Cybernetic cranial implants granting telekinetic gravity manipulation and concussive energy blasts.
+
+31. CASSANDRA NOVA
+- Film Appearance: Deadpool & Wolverine (2024)
+- Origin: Telepathic twin sister of Charles Xavier who was banished to the Void at the End of Time as an infant and ruled its wasteland gangs.
+- Powers & Gear: Omega-level telepathy and telekinesis capable of physically reaching her fingers inside victims' skulls to read or erase minds.
+
+32. SAMUEL STERNS / THE LEADER & THADDEUS ROSS / RED HULK
+- Film Appearance: Captain America: Brave New World (2025)
+- Origin: Dr. Samuel Sterns, whose cranium was mutated by Bruce Banner's gamma blood in 2008, secretly manipulated newly elected U.S. President Thaddeus Ross using gamma-laced pills to turn Ross into the Red Hulk.
+- Powers & Gear: The Leader possesses superhuman probability calculation and intellect; Red Hulk possesses Hulk-level strength accompanied by intense radiating thermal heat that rises with his anger.
